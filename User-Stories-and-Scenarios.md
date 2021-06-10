@@ -1,5 +1,3 @@
-**User Stories**
-
 ## User Personas
 * Youth potential Ultimate player: Miska, 16 year old soccer player, interested in trying Ultimate
 * Ultimate team manager or admin: Justin, 253 Ultimate team manager
