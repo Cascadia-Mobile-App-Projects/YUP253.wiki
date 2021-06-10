@@ -1,1 +1,1 @@
-****_App designed by Adam Kohler, Anton Tran, Jason Lacy, Sean Jones, and Steve Gomez-Fox_****
+****_App designed for 253YUP by Adam Kohler, Anton Tran, Jason Lacy, Sean Jones, and Steve Gomez-Fox_****
